@@ -1,0 +1,13 @@
+{
+  "name": "mb-universe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node -e \"console.log('MB UNIVERSE source tree present')\""
+  }
+}
